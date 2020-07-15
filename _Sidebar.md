@@ -1,3 +1,0 @@
-vtgvygbnjkl
-bygbn
-nink
